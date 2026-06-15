@@ -1,0 +1,13 @@
+{
+  "name": "site-builder",
+  "description": "Scaffold, validate, build, and deploy human + AI websites with one skill. Drives @string-os/astro-sfmd entirely via npx — landing pages, blogs, docs — where every page ships styled HTML for people and a raw .md twin for agents. Zero runtime dependency; works standalone on any host (GitHub Pages, Vercel).",
+  "version": "0.1.0",
+  "author": {
+    "name": "H1R AI",
+    "url": "https://h1r.ai"
+  },
+  "homepage": "https://string-os.org",
+  "repository": "https://github.com/string-os/site-builder",
+  "license": "MIT",
+  "keywords": ["astro", "sfmd", "website", "static-site", "github-pages", "markdown", "ai-native", "scaffold"]
+}

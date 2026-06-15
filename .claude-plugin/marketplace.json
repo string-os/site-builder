@@ -1,0 +1,27 @@
+{
+  "name": "string-os",
+  "owner": {
+    "name": "string-os",
+    "url": "https://github.com/string-os"
+  },
+  "metadata": {
+    "description": "Build human + AI websites: styled HTML for people, a raw .md twin for agents — scaffolded, validated, and deployed from one skill.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "site-builder",
+      "source": "./",
+      "description": "A standalone skill that scaffolds, validates, builds, and deploys SFMD sites via npx @string-os/astro-sfmd. No String runtime required; every page is published as both HTML and an agent-readable .md twin.",
+      "version": "0.1.0",
+      "author": {
+        "name": "H1R AI",
+        "url": "https://h1r.ai"
+      },
+      "homepage": "https://string-os.org",
+      "license": "MIT",
+      "keywords": ["astro", "sfmd", "website", "static-site", "github-pages", "markdown", "ai-native", "scaffold"],
+      "category": "workflow"
+    }
+  ]
+}

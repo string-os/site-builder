@@ -1,0 +1,29 @@
+{
+  "name": "site-builder",
+  "description": "Scaffold, validate, build, and deploy human + AI websites with one skill. Drives @string-os/astro-sfmd entirely via npx — landing pages, blogs, docs — where every page ships styled HTML for people and a raw .md twin for agents. Zero runtime dependency; works standalone on any host.",
+  "version": "0.1.0",
+  "author": {
+    "name": "H1R AI",
+    "url": "https://h1r.ai"
+  },
+  "homepage": "https://string-os.org",
+  "repository": "https://github.com/string-os/site-builder",
+  "license": "MIT",
+  "keywords": ["astro", "sfmd", "website", "static-site", "github-pages", "markdown", "ai-native", "scaffold"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Site Builder",
+    "shortDescription": "Scaffold and deploy human + AI websites via npx @string-os/astro-sfmd.",
+    "longDescription": "Site Builder teaches the agent to build a complete website from one content/ tree of markdown — landing page, blog, and docs — where every page is published twice: styled HTML for people and a raw .md twin for AI agents. The whole flow (scaffold, validate, build, preview, deploy to GitHub Pages) runs through npx @string-os/astro-sfmd with no runtime to install beyond node and npm. The generated site is fully functional on its own; if the user also installs String (the agent OS), the same site becomes navigable as SFMD — nav, shortcuts, and drill-in.",
+    "developerName": "H1R AI",
+    "category": "Productivity",
+    "capabilities": ["Skills"],
+    "websiteURL": "https://string-os.org",
+    "defaultPrompt": [
+      "Build me a landing page and blog as a human + AI website",
+      "Scaffold a docs site, validate it, and build it",
+      "Create a personal site I can deploy to GitHub Pages"
+    ],
+    "brandColor": "#111827"
+  }
+}

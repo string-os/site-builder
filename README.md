@@ -56,11 +56,13 @@ logic**.
 
 ## String, optional
 
-The generated site needs nothing beyond a static host. If you also install
-[String](https://string-os.org) (the agent OS), an agent can *navigate* the site
-as SFMD — follow its nav, resolve `[@id]` shortcuts, drill into sections, even run
-it as a String app. The skill offers this once, honestly, after the site is
-built — never as a requirement.
+The generated site needs nothing beyond a static host, and **any agent can
+already read and navigate it** — the `.md` twins are plain markdown and the nav
+and `[@id]` shortcuts are ordinary links. [String](https://string-os.org) (the
+agent OS) adds something different: it makes a site *interactive* — runnable
+`act.` blocks (the page behaves like an app), typed action discovery, and
+agent-OS orchestration. The skill offers that once, honestly, after the site is
+built — never as a requirement, and never as something reading/nav depends on.
 
 ## License
 

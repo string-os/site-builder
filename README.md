@@ -26,9 +26,8 @@ No MCP server, no bundled binary — the skill is the whole plugin.
 
 ## Install
 
-> Requires `@string-os/astro-sfmd >= 0.3.0` available to `npx` (the `validate`
-> command landed in 0.3.0). Until 0.3.0 is published to npm, pin a local/explicit
-> version — see SKILL.md → Requirements.
+> Requires `@string-os/astro-sfmd >= 0.3.0` (the `validate` command landed in
+> 0.3.0), which `npx` fetches automatically — `latest` on npm is `0.3.0`.
 
 **Claude Code**
 
